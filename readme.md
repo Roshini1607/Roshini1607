@@ -5,7 +5,7 @@
 I'm a Bachelor of Computer Applications graduate with hands-on experience in web development through a Django-based final-year project and a web development internship. I'm looking for an entry-level role in **web development** or **data analytics**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Roshini_Padma_S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/roshini-padma-s-169583246)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://roshini1607.github.io/html-Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://Roshini1607.github.io.)
 [![Resume](https://img.shields.io/badge/Online_Resume-View-orange?style=for-the-badge&logo=readthedocs&logoColor=white)](https://roshini1607.github.io/My-Resume/)
 [![Email](https://img.shields.io/badge/Email-roshinipadma8@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:roshinipadma8@gmail.com)
 
